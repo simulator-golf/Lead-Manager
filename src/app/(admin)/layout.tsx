@@ -10,6 +10,7 @@ const NAV_ITEMS = [
   { href: "/uploads", label: "Uploads" },
   { href: "/promos", label: "Promos" },
   { href: "/batches", label: "Lists" },
+  { href: "/sales", label: "Sales" },
   { href: "/requests", label: "Requests" },
 ];
 

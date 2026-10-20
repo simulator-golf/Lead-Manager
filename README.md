@@ -24,6 +24,8 @@ A cold-calling lead management tool:
 - **Live Google Sheets feed** — a continuously-updating view of every lead's called
   status per promo, pullable straight into a Sheet with `IMPORTDATA` (no export clicks,
   no Google account setup). See "Google Sheets feed" below.
+- **Sales page** — quick links to each location's subscription/booking page, for closing
+  a sale mid-call. Edit the list in `src/app/(admin)/sales/page.tsx`.
 - Everything except `/request`, `/login`, and `/api/export/*` requires the single admin
   password.
 
