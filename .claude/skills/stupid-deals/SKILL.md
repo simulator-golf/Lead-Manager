@@ -65,4 +65,4 @@ Be honest about what web search can't see. Marketplace pages often hide listing 
 
 ## Dashboard
 
-The user keeps a Vintage Watch Deal Board artifact (claude.ai/artifact/6wY2Z128MfATSPrT6rzpmr). Offer to add any STUPID deal to it. Don't change it without a yes.
+The user keeps a Vintage Watch Deal Board artifact (claude.ai/artifact/9ZPKaNuKPov7szst8cAMy9). Its Sync button adds live listings itself; offer to add any STUPID deal you find. Don't change it without a yes.
